@@ -94,6 +94,10 @@ h1, h2, h3 { font-family: 'Playfair Display', serif; }
 .result-card__score strong { font-size: 5rem; font-family: 'Playfair Display', serif; line-height: 1; }
 .result-card__score span { color: rgba(248,244,236,.55); font-size: 1.5rem; }
 .result-card > p { color: rgba(248,244,236,.65); }
+.result-share { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .65rem; margin: 1.6rem 0 .8rem; }
+.result-share__label { flex-basis: 100%; color: rgba(248,244,236,.65); font-size: .85rem; }
+.result-share .button { padding: .7rem 1rem; font-size: .85rem; }
+.result-share__feedback { margin: .5rem auto 1rem; max-width: 36rem; overflow-wrap: anywhere; font-size: .85rem; line-height: 1.5; }
 
 @media (max-width: 760px) {
   .site-navbar { padding: 1rem 1.2rem; }
